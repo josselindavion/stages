@@ -29,6 +29,8 @@ Les appels avec les anciens servent aussi à choisir entre les familles (« à q
 
 ```
 candidatures.csv   une ligne par entreprise ciblée : famille, format, calendrier, statut
+veille_offres.csv  une ligne par entreprise : site carrière, fréquence de vérification
+offres.csv         une ligne par offre trouvée (Gemini, Claude ou Josselin) ; consignes de Gemini dans GEMINI.md
 calendrier_finance.md  quand postuler selon le type d'entreprise (recherche du 15/11) + sources
 annuaire_mpa.md    ordre des recherches dans l'annuaire des anciens + personnes trouvées
 contacts.csv       recruteurs, alumni, profs, référents
@@ -41,7 +43,7 @@ scripts/status.py  vue rapide : pipeline + deadlines proches
 
 ## Conventions
 
-- **Statuts** (`candidatures.csv`, `veille_offres.csv` (vérification des sites carrière, à remplir), colonne `statut`) :
+- **Statuts** (`candidatures.csv`, colonne `statut`) :
   `cible` → `a_envoyer` → `envoyee` → `test` → `entretiens` → `offre` | `refus` | `abandon`
 - **Dates** au format `AAAA-MM-JJ`. Laisser vide si inconnue.
 - `nationalite` : exigence connue ou supposée (`FR`, `UE`, `aucune`, `?`). En défense, à vérifier pour chaque offre.
