@@ -1,6 +1,7 @@
 % Version 2 of the English finance CV (16/12/2026), after the 6-reviewer review.
 % The current version (blocs/en.tex) is left untouched.
 
+\hyphenpenalty=10000 \exhyphenpenalty=10000
 \renewcommand{\lignesep}{:}
 \entete{Josselin Davion-Jouffre}
   {\href{mailto:josselin.davion--jouffre@etu.minesparis.psl.eu}{josselin.davion{-}{-}jouffre@etu.minesparis.psl.eu} \enspace|\enspace +33 7 69 31 69 36 \enspace|\enspace \href{https://www.linkedin.com/in/josselin-jouffre-8a12043a3}{linkedin.com/in/josselin-jouffre-8a12043a3}}
@@ -18,10 +19,9 @@
 
 \entree{Additional Training in Quantitative Finance}{2026 -- 2027}{Auditing student at ETH Zürich and self-study, alongside internship}{Zurich, Switzerland}
 \begin{points}
-  \item Derivatives (Hull, in progress): futures and hedging, rates (zero rates, FRAs, duration), forwards, options
+  \item Derivatives (Hull): futures and hedging, rates (zero rates, FRAs, duration), forwards, options
   \item Financial time series (Tsay): returns and stylised facts, AR, MA, ARMA and GARCH models
   \item Machine learning (P.\ Cheridito's course, ETH): regularisation, trees and boosting, SVMs, neural networks
-  \item Projects: deep hedging (ongoing), 99\% VaR with backtest, regularised regression, credit scoring
 \end{points}
 
 \entree{Lycée Lakanal -- Classes Préparatoires}{2023 -- 2025}{PSI* -- intensive two-year programme in maths, physics and engineering}{Sceaux, France}
@@ -45,7 +45,16 @@
   \item Developing an ML model to detect fraudulent declarations (hours split to cut the commission)
 \end{points}
 
-\section{Projects}
+\section{Quantitative Finance Projects}
+
+\begin{points}
+  \item Deep hedging (ongoing): neural-network option hedging with transaction costs vs Black-Scholes delta
+  \item Stylised facts and VaR: fat tails (kurtosis, Jarque-Bera), volatility clustering (ACF, Ljung-Box), historical, Gaussian and Student 99\% VaR with backtest
+  \item Credit scoring (ETH course): logistic regression and calibrated kernel SVM, comparison of lending strategies
+  \item House prices (ETH course): OLS, ridge, lasso and elastic net tuned by cross-validation, leakage-free pipelines
+\end{points}
+
+\section{Other Projects}
 
 \entree{Mines Paris Engineering Project -- CEMEF}{Nov 2025}{Team project}{Sophia Antipolis, France}
 \begin{points}

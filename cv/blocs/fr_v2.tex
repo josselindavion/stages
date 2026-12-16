@@ -1,6 +1,7 @@
 % Version 2 du CV finance FR (16/12/2026), proposée après la revue des 6 relecteurs.
 % La version actuelle (blocs/fr.tex) reste intacte.
 
+\hyphenpenalty=10000 \exhyphenpenalty=10000
 \entete{Josselin Davion-Jouffre}
   {\href{mailto:josselin.davion--jouffre@etu.minesparis.psl.eu}{josselin.davion{-}{-}jouffre@etu.minesparis.psl.eu} \enspace|\enspace +33 7 69 31 69 36 \enspace|\enspace \href{https://www.linkedin.com/in/josselin-jouffre-8a12043a3}{linkedin.com/in/josselin-jouffre-8a12043a3}}
   {Stage de césure de 6 mois en finance de marché et quantitative, entre juin 2027 et août 2028}
@@ -17,10 +18,9 @@
 
 \entree{Formation complémentaire en finance quantitative}{2026 -- 2027}{Auditeur libre à l'ETH Zürich et autoformation, en parallèle du stage}{Zurich}
 \begin{points}
-  \item Produits dérivés (Hull, lecture en cours) : futures et couverture, taux zéro, FRA, duration, forwards, options
+  \item Produits dérivés (Hull) : futures et couverture, taux zéro, FRA, duration, forwards, options
   \item Séries temporelles financières (Tsay) : rendements et faits stylisés, modèles AR, MA, ARMA et GARCH
   \item Machine learning (cours de P.\ Cheridito, ETH) : régularisation, arbres et boosting, SVM, réseaux de neurones
-  \item Projets : deep hedging (en cours), VaR à 99\,\% avec backtest, régression régularisée, scoring de crédit
 \end{points}
 
 \entree{Lycée Lakanal -- Classes préparatoires}{2023 -- 2025}{PSI* -- mathématiques, physique, sciences de l'ingénieur}{Sceaux}
@@ -44,7 +44,16 @@
   \item Développement en cours d'un modèle de ML de détection des déclarations frauduleuses (heures fractionnées)
 \end{points}
 
-\section{Projets}
+\section{Projets en finance quantitative}
+
+\begin{points}
+  \item Deep hedging (en cours) : couverture d'options par réseau de neurones avec frictions, contre le delta BS
+  \item Faits stylisés et VaR : queues épaisses (kurtosis, Jarque-Bera), regroupement de la volatilité (ACF, Ljung-Box), VaR à 99\,\% historique, gaussienne et Student avec backtest
+  \item Scoring de crédit (cours ETH) : régression logistique et SVM à noyau calibré, comparaison de stratégies d'octroi
+  \item Prix immobiliers (cours ETH) : MCO, ridge, lasso et ElasticNet par validation croisée, pipelines sans fuite
+\end{points}
+
+\section{Autres projets}
 
 \entree{MIG Mines Paris -- CEMEF}{nov.\ 2025}{Projet d'ingénierie en équipe}{Sophia Antipolis}
 \begin{points}
