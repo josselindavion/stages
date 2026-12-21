@@ -26,7 +26,7 @@ Le script `scripts/status.py` lit ce fichier.
 - [ ] 2026-12-06 — Annuaire MPA : vague 2 (fonds quant)
 - [ ] 2026-11-16 — SMS de remerciement à Enzo Alifano
 - [ ] 2026-11-23 — LeetCode commencé (liste « Top Interview 150 », Python) — demander une place dans le programme quant-ml
-- [ ] AVANT CHAQUE CANDIDATURE — Vérifier le CV : ne garder dans « Formation complémentaire » que ce qui est fait ou en cours (background checks, cf. appel Alifano) ; en particulier projet 2 (marqué fini) et projet 3 (marqué en cours) : les remettre à leur état réel
+- [ ] AVANT CHAQUE CANDIDATURE — Vérifier le CV : ne garder dans « Formation complémentaire » que ce qui est fait ou en cours (background checks, cf. appel Alifano) ; en particulier projet 2 (marqué fini) et projet 3 et pricer d'autocall (marqués en cours) : les remettre à leur état réel
 - [ ] 2026-11-23 — (optionnel) G-Research Quant Research Internship, été 2027 à Londres, date limite (F27)
 - [ ] 2026-11-30 — Maven : Register Your Interest (offre 6 mois fermée le 21/11 ; viser janvier 2028) (F33)
 - [ ] 2026-12-15 — (optionnel) Stages d'été 2027 : Jane Street, Citadel, SIG (F22, F31, F32)
