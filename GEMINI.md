@@ -6,8 +6,9 @@ les ajouter dans `offres.csv`**. Tu ne postules à rien, tu ne contactes personn
 ## Le profil
 
 - Élève-ingénieur aux Mines de Paris (PSL), en 2e année, diplôme en 2029, nationalité française.
-- Année de césure de juin 2027 à août 2028 : il cherche un **stage d'environ 6 mois** (pas un stage d'été de
-  8 à 12 semaines) qui commence entre juin 2027 et février 2028.
+- Disponible de mai 2027 à août 2028 (année de césure) : il cherche surtout des **stages d'environ 6 mois** qui
+  commencent entre mai 2027 et février 2028 (septembre compris), mais aussi les **stages d'été 2027** (8 à 12
+  semaines) encore ouverts : signaler le critère d'année de diplôme (il est diplômé en 2029).
 - Métiers visés, par priorité : (1) activités de marché en banque : structuration, trading, strats, sales, quant ;
   (2) recherche quantitative appliquée en fonds (statistiques, ML) ; (3) market makers, si le stage dure environ 6 mois.
   En plan B : trading d'énergie et de matières premières, gestion de bilan (ALM) en banque.

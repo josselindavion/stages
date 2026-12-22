@@ -3,7 +3,8 @@
 Ce dépôt est l'espace de **recherche de stages** de Josselin (Mines de Paris, en stage de recherche à l'ETH Zurich
 jusqu'au 31/01/2027). Toujours répondre en **français**, en tutoyant.
 
-- **Disponibilité (15/11/2026) :** de juin 2027 à août 2028 (année de césure), retour aux Mines en septembre 2028.
+- **Disponibilité (22/12/2026) :** de **mai 2027** à août 2028 (année de césure), retour aux Mines en septembre 2028.
+  Il veut aussi voir les **stages d'été 2027** encore ouverts et les stages qui commencent en mai ou en septembre 2027.
   Idéalement **deux stages d'environ 6 mois** : la finance est prioritaire, la défense secondaire, mais **ce n'est pas
   un ordre dans le temps** (15/11) : le stage finance peut tomber dans la 1re ou la 2e moitié de la césure.
   Ne pas fermer la porte à la finance quantitative : les formulations (CV, messages) restent ouvertes
