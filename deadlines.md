@@ -12,6 +12,16 @@ Le script `scripts/status.py` lit ce fichier.
 
 - [ ] TOUS LES 2 JOURS — Remplir `veille_offres.csv` puis faire le point avec Claude
 
+- [ ] 2026-12-22 — VEILLE COMPLÈTE (141 entreprises, colonne `priorite`) : envoyer ce soir Goldman Sachs (4 vœux), Jump M1/M2, Morgan Stanley TMG juillet, Barclays STS + Quant Analytics, DWS Structuring
+- [ ] 2026-12-31 — Man AHL : 2027 Systematic Quant Researcher Internship, 6 mois off-cycle, DATE LIMITE (F40)
+- [ ] 2026-12-31 — Maven : « Register Your Interest » (stage quant trader 6 mois, rentrée de juillet) (F33)
+- [ ] 2027-01-04 — D. E. Shaw : Insight Programme Londres (08/04/2027, diplômés 2029), date limite 23h59 heure de Londres
+- [ ] 2027-01-05 — Amundi : réouverture du site carrière, filtrer les stages quant de juin-juillet 2027 (F42)
+- [ ] 2027-01-10 — Vérifier à la main : CFM (7 stages), Candriam 2026-459, TotalEnergies Genève (3 offres), Statkraft, BlackRock off-cycle (décider), Citadel (créneau sept.-déc.)
+- [ ] 2027-02-01 — (optionnel) Optiver FutureFocus Quants 2027 (5 jours à Amsterdam en mai, accélère un stage d'été)
+- [ ] 2027-03-01 — Robeco Super Quant Internship : réouverture ; écrire avant à sq@robeco.nl pour confirmer l'éligibilité
+- [ ] 2027-03-31 — GSA Capital : stage QR, postuler avant fin mars (visa UK)
+
 - [x] 2026-11-18 — Appel Hadrien Do Cao (Euronext, recherche quant)
 - [ ] 2026-11-25 — Euronext : écrire au responsable Quant Research dès réception de son adresse (Hadrien) (F44)
 - [ ] 2026-12-15 — Atelier CV / entretien blanc aux Mines (conseil de Hadrien)
