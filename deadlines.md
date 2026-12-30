@@ -13,7 +13,7 @@ Le script `scripts/status.py` lit ce fichier.
 - [ ] TOUS LES 2 JOURS — Remplir `veille_offres.csv` puis faire le point avec Claude
 
 - [ ] 2026-12-22 — VEILLE COMPLÈTE (141 entreprises, colonne `priorite`) : envoyer ce soir Goldman Sachs (4 vœux parmi Paris Strats 175429, Paris S&T 171438, Londres Structuring 189736, Londres Strats 175424), Jump M1/M2, Barclays STS + Quant Analytics, DWS Structuring (PAS Morgan Stanley TMG : profil juridique)
-- [ ] 2026-12-31 — Man AHL : 2027 Systematic Quant Researcher Internship, 6 mois off-cycle, DATE LIMITE (F40)
+- [x] 2026-12-31 — (envoyé le 30/12) Man AHL : 2027 Systematic Quant Researcher Internship, 6 mois off-cycle, DATE LIMITE (F40)
 - [ ] 2026-12-31 — Maven : « Register Your Interest » (stage quant trader 6 mois, rentrée de juillet) (F33)
 - [ ] 2026-12-31 — Quadrature Capital : stages d'été (QR / QDev, Londres), candidatures traitées jusqu'au 31/12 seulement
 - [ ] 2026-12-31 — Millennium QR Intern Dublin (été) ; Millennium QR Intern Paris au fil de l'eau (max 2 candidatures Millennium)
