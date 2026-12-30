@@ -44,3 +44,5 @@ d'énumération en trois temps, pas de tiret long, pas de mots creux (*passionat
 des faits concrets et des chiffres plutôt que des jugements ; rien sur sa façon de travailler qu'il n'a pas dit lui-même. Exception voulue : l'accroche COLIBRI « built around one line of the French tax code » est gardée.
 
 **Dates (30/12) :** toujours montrer la flexibilité : stage de 6 mois avec un début possible à n'importe quel moment entre juin 2027 et mars 2028 (juin, septembre, janvier…). Ne jamais écrire seulement « à partir de juin ». Dans les formulaires qui demandent une date de début, mettre juin 2027 et préciser la flexibilité dans un champ libre s'il existe.
+
+**Paragraphe ETH (30/12) :** le cœur du stage est l'automatisation des pipelines d'essais et la recherche d'efficacité ; le solveur de plans de découpe n'est qu'un exemple, jamais présenté comme le travail principal. Phrase de référence : « my main work has been to automate the lab's testing pipelines and make them more efficient. For example, I automated specimen measurement […] and wrote an optimisation solver for cutting plans that the lab now uses […] ».
