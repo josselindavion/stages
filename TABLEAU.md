@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 12 |
-| … dont cette semaine | 11 |
+| Candidatures envoyées | 16 |
+| … dont cette semaine | 15 |
 | Tests en ligne reçus | 1 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -57,13 +57,17 @@
 | 2026-12-30 | Goldman Sachs | 2027 Paris FICC & Equities S&T Seasonal/Off-Cycle | envoyé |
 | 2026-12-30 | Man Group (Man AHL) | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | envoyé |
 | 2026-12-30 | Squarepoint Capital | Intern Quant Researcher | envoyé |
+| 2026-12-30 | Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | envoyé |
 | 2026-12-30 | Jump Trading | Campus Quantitative Trader (Intern) | envoyé |
 | 2026-12-30 | Maven Securities | Amsterdam Trader Summer Internship 2027 | envoyé |
+| 2026-12-30 | Citadel | Quantitative Trading - Intern (Europe) | envoyé |
+| 2026-12-30 | Citadel | Quantitative Research Analyst Intern - BS/MS (Europe) | envoyé |
 | 2026-12-30 | Quadrature Capital | Quant Developer Internship (pas de QR dans le formulaire) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | The Hague | Asset and Wealth Management Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
 | 2026-12-30 | BNP Paribas CIB | Risk Quantitative Analyst Trainee (Risk Quantitative Research) | envoyé |
 | 2026-12-30 | Barclays | Sales, Trading and Structuring Off Cycle Internship Programme 2027 London (JR-0000124716) | test |
+| 2026-12-30 | Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | envoyé |
 | 2026-12-23 | Goldman Sachs | 2027 Paris FICC & Equities Quantitative Strats Off-Cycle | envoyé |
 
 ## Offres repérées, à traiter
@@ -107,7 +111,6 @@
 | Rothschild & Co | 2027 UK Rothschild & Co Redburn Sales Summer Intern programme | juin 2027 | au fil de l'eau | https://www.rothschildandco.com/fr/carrieres/etudiants-et-jeunes-diplomes/rechercher-un-programme/2027-uk-rothschild-co-redburn-sales-summer-intern-programme-london/ |
 | UniCredit | Structured Products Trading - Client Risk Management - Curricular Internship | non indiqué | non indiquée | https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Structured-Products-Trading-Client-Risk-Management-Curricular-Internship/70717 |
 | Morgan Stanley | Institutional Equities Off Cycle Internship 2027 - Transactional Management Group | janvier ou juillet 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/morgan-stanley/institutional-equities-off-cycle-internship-2027 |
-| Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | juin à août (autres périodes possibles) | non indiquée | https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
 | Qube Research & Technologies (QRT) | 2027 - Internship, Software Engineering and Quantitative Development | au choix | au fil de l'eau | https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002 |
 | Qube Research & Technologies (QRT) | 2027 - Internship, Quantitative Research and Trading | au choix (2027) | 2026-11-30 | https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002 |
 | Qube Research & Technologies (QRT) | 2027 - Internship, Data Engineering | au choix | non indiquée | https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002 |
@@ -137,8 +140,6 @@
 | DRW | Quantitative Trading Analyst Internship 2027 | été 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/drw/quantitative-trading-analyst-internship-london-2027-atib |
 | DRW | Quantitative Research Intern (2027) | été 2027 | au fil de l'eau | https://job-boards.greenhouse.io/drweng/jobs/7957756 |
 | Da Vinci Trading | Quant Trading Intern (May 2027) | mai 2027 | non indiquée | https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4746470101 |
-| Citadel Securities | Quantitative Trading - Intern (Europe) | été 2027 | non indiquée | https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/ |
-| Citadel Securities | Quantitative Research Analyst Intern - BS/MS (Europe) | été 2027 | non indiquée | https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
 | Bloomberg | 2027 London Summer Internship - Analytics & Sales - French Speakers | 2027-06-28 (jusqu'au 2027-09-03) | 2027-01-31 | https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953 |
 | BlackRock | 2027 Off-Cycle Internship Program - EMEA (Paris, Private Debt) | juin 2027 (juin à déc.) | au fil de l'eau | https://careers.blackrock.com/en/job/london/2027-off-cycle-internship-program-emea/45831/97104654800 |
 | PIMCO | 2027 Summer Intern - Account Analyst, London (French speaking) | début juin 2027 | au fil de l'eau | https://jobs.workable.com/jobs/4f737215-8334-4b5e-824a-1c16d5a683de.md |
@@ -153,7 +154,6 @@
 | Optiver | Quantitative Research Internship (2027 Start) | été 2027 |  | https://www.optiver.com/join-us/jobs/8488699002 |
 | Flow Traders | Summer Trading Internship | 2027-07-01 | au fil de l'eau | https://job-boards.greenhouse.io/flowtraders/jobs/6033643 |
 | IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
-| Citadel / Citadel Securities | Quantitative Research Analyst Intern – BS/MS (Europe) | été 2027 |  | https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
