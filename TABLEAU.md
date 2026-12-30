@@ -149,6 +149,13 @@
 | Engie GEMS | Intern - Quant Researcher (F/H), 6 mois (réf. 75723, desk ETFM) | non indiqué | au fil de l'eau | https://espace-emploi.agefiph.fr/candidat/offres/stages-developpeur-de-modeles-quantitatifs-h-f-la-garenne-colombes-ile-de-france-environnement-eau-energie-stage-22558034 |
 | UBS (Asset Management) | 2027 Internship - Institutional Client Service Switzerland - ZH | 2027-07-01 | non indiquée | https://talendo.ch/en/unternehmen/ubs/141597-2027-internship-institutional-client-service-switzerland-zh |
 | Shell | Assessed Internship Programme 2027 (Trading & Supply…) | juin 2027 | 2027-01-31 | https://www.brightnetwork.co.uk/graduate-jobs/shell/assessed-internship-programme-london-2027-at5q |
+| Optiver | FutureFocus: Quants 2027 (journée, 10/05/2027, EU) — porte vers un stage 2028 | 2027-05-10 | 2027-02-01 | https://optiver.com/join-us/jobs/8745619002 |
+| Optiver | Quantitative Research Internship (2027 Start) | été 2027 |  | https://www.optiver.com/join-us/jobs/8488699002 |
+| Flow Traders | Summer Trading Internship | 2027-07-01 | au fil de l'eau | https://job-boards.greenhouse.io/flowtraders/jobs/6033643 |
+| IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
+| Citadel / Citadel Securities | Quantitative Research Analyst Intern – BS/MS (Europe) | été 2027 |  | https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
+| Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
+| UBS | Global Markets Off-cycle Internship 2027 | à vérifier |  | https://www.brightnetwork.co.uk/graduate-jobs/ubs/global-markets-off-cycle-internship-2027-paris |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
