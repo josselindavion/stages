@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 9 |
-| … dont cette semaine | 8 |
+| Candidatures envoyées | 10 |
+| … dont cette semaine | 9 |
 | Tests en ligne reçus | 0 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -55,6 +55,7 @@
 | 2026-12-30 | Jump Trading | Campus Quantitative Researcher (M1/M2 Intern) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 Paris FICC & Equities S&T Seasonal/Off-Cycle | envoyé |
 | 2026-12-30 | Man Group (Man AHL) | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | envoyé |
+| 2026-12-30 | Squarepoint Capital | Intern Quant Researcher | envoyé |
 | 2026-12-30 | Jump Trading | Campus Quantitative Trader (Intern) | envoyé |
 | 2026-12-30 | Maven Securities | Amsterdam Trader Summer Internship 2027 | envoyé |
 | 2026-12-30 | Quadrature Capital | Quant Developer Internship (pas de QR dans le formulaire) | envoyé |
@@ -69,7 +70,6 @@
 | Morgan Stanley | 2027 Sales & Trading Off-Cycle Internship | juillet 2027 | aucune (au fil de l'eau) | https://www.morganstanley.com/people/students-graduates |
 | Barclays | Sales, Trading and Structuring Off Cycle Internship 2027 | à proposer | aucune (au fil de l'eau) | https://search.jobs.barclays/en/job/paris/sales-trading-and-structuring-off-cycle-internship-programme-2027-paris/13015/100128639600 |
 | QRT | 2027 Internship Quantitative Research (and Trading) | juin 2027 | aucune (au fil de l'eau) | https://targetjobs.co.uk/jobs/2027-internship-quantitative-research-241547 |
-| Squarepoint Capital | Intern Quant Researcher | à proposer | aucune | https://www.squarepoint-capital.com/careers |
 | Murex | Stages 3A Trading (MACS) et Quant (RL, volatilité locale) | 2027 |  | https://www.welcometothejungle.com/fr/companies/murex/jobs |
 | Cubist (Point72) | Quantitative Researcher – Intern | à proposer | aucune | https://careers.point72.com |
 | Crelan Bank | Internship – Balance Sheet Management risks quant | dès mars 2027, dates flexibles |  | mailto:Olivier.dewell@crelan.be |
@@ -107,7 +107,6 @@
 | Rothschild & Co | 2027 UK Rothschild & Co Redburn Sales Summer Intern programme | juin 2027 | au fil de l'eau | https://www.rothschildandco.com/fr/carrieres/etudiants-et-jeunes-diplomes/rechercher-un-programme/2027-uk-rothschild-co-redburn-sales-summer-intern-programme-london/ |
 | UniCredit | Structured Products Trading - Client Risk Management - Curricular Internship | non indiqué | non indiquée | https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Structured-Products-Trading-Client-Risk-Management-Curricular-Internship/70717 |
 | Morgan Stanley | Institutional Equities Off Cycle Internship 2027 - Transactional Management Group | janvier ou juillet 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/morgan-stanley/institutional-equities-off-cycle-internship-2027 |
-| Squarepoint Capital | Intern Quant Researcher | au choix | au fil de l'eau | https://squarepoint-capital.com/early-careers |
 | Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | juin à août (autres périodes possibles) | non indiquée | https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
 | Qube Research & Technologies (QRT) | 2027 - Internship, Software Engineering and Quantitative Development | au choix | au fil de l'eau | https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002 |
 | Qube Research & Technologies (QRT) | 2027 - Internship, Quantitative Research and Trading | au choix (2027) | 2026-11-30 | https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002 |
