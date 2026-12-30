@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 10 |
-| … dont cette semaine | 9 |
+| Candidatures envoyées | 11 |
+| … dont cette semaine | 10 |
 | Tests en ligne reçus | 0 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -59,6 +59,7 @@
 | 2026-12-30 | Quadrature Capital | Quant Developer Internship (pas de QR dans le formulaire) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | The Hague | Asset and Wealth Management Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
+| 2026-12-30 | BNP Paribas CIB | Risk Quantitative Analyst Trainee (Risk Quantitative Research) | envoyé |
 | 2026-12-23 | Goldman Sachs | 2027 Paris FICC & Equities Quantitative Strats Off-Cycle | envoyé |
 
 ## Offres repérées, à traiter
