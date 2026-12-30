@@ -40,8 +40,6 @@
 
 - **2026-12-31** : Off-cycle au fil de l'eau : QRT Quant Developer (Paris), Squarepoint Intern QR (6 mois), CA-CIB Recherche Quantitative + Assistant quant AI, Engie GEMS Quant Researcher (réf. 75723)
 - **2026-12-31** : Été 2027 encore ouverts, sans critère de diplôme : Jane Street QT + QR (Londres), Citadel Securities QT + QR, Citadel QR (Paris/Londres/Zurich), HRT, SIG, Jump QT Londres, Graham Capital
-- **2027-01-04** : D. E. Shaw : Insight Programme Londres (08/04/2027, diplômés 2029), date limite 23h59 heure de Londres
-- **2027-01-04** : D. E. Shaw : Insight Programme, Londres (1 jour) (offre O063, repérée)
 - **2027-01-05** : Amundi : Amundi : réouverture du site carrière, filtrer les stages quant de juin-juillet 2027 (F42)
 - **2027-01-10** : Rothschild & Co Asset Management : Rothschild & Co AM, session de juillet 2027 (F46)
 - **2027-01-10** : Vérifier à la main : CFM (7 stages), Candriam 2026-459, TotalEnergies Genève (3 offres), Statkraft, BlackRock off-cycle (décider), Citadel (créneau sept.-déc.)
@@ -119,7 +117,6 @@
 | G-Research | Quant Research Internship 2027 | 2027-06-21 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/g-research/quant-research-internship-2027 |
 | GSA Capital | Quantitative Researcher - Intern | non indiqué | fin mars si visa | https://www.kadoa.com/quant/job/gsacapital-quantitative-researcher-intern-014615f8 |
 | ExodusPoint | Quantitative Research Intern | non indiqué | non indiquée | https://job-boards.greenhouse.io/exoduspoint/jobs/7659163002 |
-| D. E. Shaw | Insight Programme, Londres (1 jour) | 2027-04-08 | 2027-01-04 | https://campus.deshaw.com/ |
 | Kepler Cheuvreux | Stage - Sales Cross Asset - Paris (Structured Solutions) | dès que possible | non indiquée | https://keplercheuvreux.teamtailor.com/jobs/8297443-stage-sales-cross-asset-paris |
 | Goldman Sachs | 2027 | EMEA | Paris | FICC & Equities (Sales & Trading) | Summer Analyst | été 2027 | non indiquée | https://higher.gs.com/roles/170676 |
 | Crédit Agricole CIB | Recherche Quantitative H/F (stage, Global Markets) | non indiqué | non indiquée | https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/recherche-quantitative-h-f_montrouge |
