@@ -152,7 +152,6 @@
 
 | Entreprise | Dernière vérif. | Lien |
 |---|---|---|
-| BNP Paribas CIB | 2026-12-22 | https://group.bnpparibas/emploi-carriere |
 | Goldman Sachs | 2026-12-22 | https://higher.gs.com |
 | Barclays | 2026-12-22 | https://search.jobs.barclays |
 | Candriam | 2026-12-22 | https://jobs.candriam.com |
@@ -166,3 +165,4 @@
 | Macquarie (Commodities & Global Markets) | 2026-12-22 | https://www.macquarie.com/uk/en/careers/graduates-and-interns/programmes-and-business-groups.html |
 | DWS | 2026-12-22 | https://www.dws-earlycareers.groupgti.com |
 | DGSE | 2026-12-22 | https://www.dgse.gouv.fr/sites/default/files/2026-06/focus_etudiants_2026.pdf |
+| BNP Paribas CIB | 2026-12-30 | https://group.bnpparibas/emploi-carriere |
