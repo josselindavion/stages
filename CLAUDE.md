@@ -41,4 +41,4 @@ quel ordre.
 Chaque lettre doit sonner écrite par Josselin, pas par une IA. Phrases simples et factuelles, longueurs variées ;
 pas de formule choc en fin de paragraphe, pas de « not X but Y », pas de révélation après deux-points, pas
 d'énumération en trois temps, pas de tiret long, pas de mots creux (*passionate, drive, thrive, draws me, journey*) ;
-des faits concrets et des chiffres plutôt que des jugements ; rien sur sa façon de travailler qu'il n'a pas dit lui-même.
+des faits concrets et des chiffres plutôt que des jugements ; rien sur sa façon de travailler qu'il n'a pas dit lui-même. Exception voulue : l'accroche COLIBRI « built around one line of the French tax code » est gardée.
