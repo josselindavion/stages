@@ -76,7 +76,6 @@
 | Cubist (Point72) | Quantitative Researcher – Intern | à proposer | aucune | https://careers.point72.com |
 | Crelan Bank | Internship – Balance Sheet Management risks quant | dès mars 2027, dates flexibles |  | mailto:Olivier.dewell@crelan.be |
 | Goldman Sachs | 2027 EMEA Paris The Core Quantitative Strats Seasonal/Off Cycle Internship | à proposer | aucune (au fil de l'eau) | https://higher.gs.com/roles/175430 |
-| UBS | Global Markets Off-Cycle Internship 2027 | non indiquée | non indiquée | https://www.brightnetwork.co.uk/graduate-jobs/ubs/global-markets-off-cycle-internship-2027-paris |
 | Euronext | Quantitative Research Intern – Factor Investing (Index team) | dès que possible, idéalement janvier 2027 | non indiquée | https://www.euronext.com/en/about/careers/job-offers/r30049-france-quantitative-research-intern-factor-investing |
 | Euronext | Quant Analyst Intern (ETF Market Structure) | non indiquée | non indiquée | https://www.euronext.com/en/about/careers/job-offers/r27269-france-quant-analyst-intern |
 | BNP Paribas CIB | Stage Assistant Inventory Management Trading (Delta One Flow Trading) | non indiquée | non indiquée | https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-inventory-management-trading-h-f |
@@ -156,7 +155,6 @@
 | IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
 | Citadel / Citadel Securities | Quantitative Research Analyst Intern – BS/MS (Europe) | été 2027 |  | https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
-| UBS | Global Markets Off-cycle Internship 2027 | à vérifier |  | https://www.brightnetwork.co.uk/graduate-jobs/ubs/global-markets-off-cycle-internship-2027-paris |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
@@ -166,7 +164,6 @@
 | Candriam | 2026-12-22 | https://jobs.candriam.com |
 | TotalEnergies Trading & Shipping / Gas & Power | 2026-12-22 | https://jobs.totalenergies.com |
 | CFM (Capital Fund Management) | 2026-12-22 | https://jobs.cfm.com/go/Internship/9276655/ |
-| Citadel | 2026-12-22 | https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/ |
 | Jump Trading | 2026-12-22 | https://www.jumptrading.com/careers/ |
 | Man Group (Man AHL) | 2026-12-22 | https://www.man.com/graduate-programmes |
 | BlackRock | 2026-12-22 | https://careers.blackrock.com/category/students-and-graduates-jobs/45831/9022304/1 |
@@ -176,3 +173,4 @@
 | DGSE | 2026-12-22 | https://www.dgse.gouv.fr/sites/default/files/2026-06/focus_etudiants_2026.pdf |
 | BNP Paribas CIB | 2026-12-30 | https://group.bnpparibas/emploi-carriere |
 | Barclays | 2026-12-30 | https://search.jobs.barclays |
+| Citadel | 2026-12-30 | https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/ |
