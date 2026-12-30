@@ -44,6 +44,7 @@
 - **2027-01-05** : Amundi : Amundi : réouverture du site carrière, filtrer les stages quant de juin-juillet 2027 (F42)
 - **2027-01-05** : Crédit Agricole CIB : Site de recrutement fermé jusqu'au 04/01 : refaire la recherche (Expertise Financière et Technique, Risque, Transformation numérique & data ; France + Europe) (F04)
 - **2027-01-05** : Optiver FutureFocus Quants : postuler (CV 6 mois) entre le 01/01 et le 01/02 → test en février ; d'ici là, 15 min/jour de Zetamac + simulations 80-in-8
+- **2027-01-08** : Leonteq : Site carrières en maintenance ; LinkedIn filtré Suisse + Stage (Trading Internship Zurich, 6 mois) ; sinon candidature ciblée via un contact (F12)
 - **2027-01-10** : Rothschild & Co Asset Management : Rothschild & Co AM, session de juillet 2027 (F46)
 - **2027-01-10** : Vérifier à la main : CFM (7 stages), Candriam 2026-459, TotalEnergies Genève (3 offres), Statkraft, BlackRock off-cycle (décider), Citadel (créneau sept.-déc.)
 - **2027-01-12** : Marshall Wace : Quantitative Research Internship – London – 2027 (offre O054, repérée)
