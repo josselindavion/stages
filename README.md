@@ -25,33 +25,32 @@ Ce qui le différencie : la culture financière (produits, marchés, actualité)
 `quant-ml` pour la famille 2, les probabilités d'entretien quotidiennes pour les trois.
 Les appels avec les anciens servent aussi à choisir entre les familles (« à quoi ressemble ta journée ? »).
 
-## Structure
+## Structure (réorganisation du 30/12/2026)
 
 ```
-candidatures.csv   une ligne par entreprise ciblée : famille, format, calendrier, statut
-veille_offres.csv  une ligne par entreprise : site carrière, fréquence de vérification
-offres.csv         une ligne par offre trouvée (Gemini, Claude ou Josselin) ; consignes de Gemini dans GEMINI.md
-calendrier_finance.md  quand postuler selon le type d'entreprise (recherche du 15/11) + sources
-annuaire_mpa.md    ordre des recherches dans l'annuaire des anciens + personnes trouvées
-contacts.csv       recruteurs, alumni, profs, référents
-contacts/suivi_anciens.csv  suivi des 126 messages aux anciens (statut, réponse, appel)
-deadlines.md       échéances datées + administratif (césure, conventions)
-prep/              prépa entretiens (quant, technique défense)
-cv/                CV en LaTeX (finance FR/EN, défense FR) + lettres — voir cv/README.md
-scripts/status.py  vue rapide : pipeline + deadlines proches
+TABLEAU.md         tableau de bord GÉNÉRÉ (chiffres, rappels, échéances, candidatures, sites à vérifier) : ne pas modifier
+entreprises.csv    une ligne par entreprise : famille, priorité, site carrière, qui vérifie (moi = Claude, toi = Josselin), statut, prochaine action
+offres.csv         une ligne par offre : lien, dates, statut, date d'envoi (une candidature = une offre au statut envoyé ou plus loin)
+contacts.csv       une ligne par personne : anciens des Mines, contacts, messages, réponses, appels
+rappels.csv        tâches datées qui ne sont pas liées à une offre (administratif, veille, appels) ; colonne fait = oui une fois faite
+cv/                CV en LaTeX (finance FR/EN, version été, défense FR) — voir cv/README.md
+lettres/           lettres de motivation, un dossier par entreprise
+docs/              calendrier de recrutement, annuaire des anciens, comptes rendus d'appels, préparation des entretiens, modèles de messages
+scripts/tableau.py régénère TABLEAU.md
 ```
 
 ## Conventions
 
-- **Statuts** (`candidatures.csv`, colonne `statut`) :
-  `cible` → `a_envoyer` → `envoyee` → `test` → `entretiens` → `offre` | `refus` | `abandon`
-- **Dates** au format `AAAA-MM-JJ`. Laisser vide si inconnue.
-- `nationalite` : exigence connue ou supposée (`FR`, `UE`, `aucune`, `?`). En défense, à vérifier pour chaque offre.
-- Le champ `notes` est libre. Pas de virgule nue : mettre la valeur entre guillemets si besoin.
+- **Statut d'une offre** (`offres.csv`) : `repérée` → `envoyé` → `test` → `entretien` → `offre` | `refus` ;
+  ou `fermée`, `non éligible`, `abandonnée`.
+- **Statut d'une entreprise** (`entreprises.csv`) : `cible`, `postulé`, `écarté`.
+- **Colonne `verif`** : `moi` = Claude lit le site (Greenhouse, Lever, Welcome to the Jungle, JobTeaser…) ;
+  `toi` = portail en JavaScript (Workday, Taleo, sites des banques) que Josselin vérifie avec les filtres donnés.
+- **Dates** au format `AAAA-MM-JJ`.
+- Chaque candidature envoyée est enregistrée tout de suite dans `offres.csv` (statut, date d'envoi, CV et lettre utilisés).
 
 ## Usage
 
 ```bash
-python3 scripts/status.py            # pipeline + deadlines à 21 jours
-python3 scripts/status.py --jours 7  # horizon plus court
+python3 scripts/tableau.py   # régénère TABLEAU.md
 ```

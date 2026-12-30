@@ -35,4 +35,4 @@ Il faut `latexmk` (TeX Live). Sinon, Overleaf : importer le dossier `cv/`.
 
 - Une page, pas de photo, pas de paragraphe d'accroche.
 - Des chiffres dans chaque puce quand c'est possible.
-- Quand on envoie une candidature, noter dans `candidatures.csv` la version envoyée (ou le commit).
+- Quand on envoie une candidature, noter dans `offres.csv` (colonne `notes`) la version du CV et la lettre envoyées.
