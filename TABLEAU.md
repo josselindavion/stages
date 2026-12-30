@@ -1,4 +1,4 @@
-# Tableau de bord des stages (2026-12-30)
+# Tableau de bord des stages (2026-12-31)
 
 > Fichier généré par `python scripts/tableau.py`. Ne pas le modifier à la main.
 
@@ -35,11 +35,11 @@
 - **2026-12-15** : Vérifier les règles de convention de stage pendant la césure (deux conventions, durée max, stage à l'étranger)
 - **2026-12-15** : Atelier CV / entretien blanc aux Mines (conseil de Hadrien)
 - **2026-12-15** : (optionnel) Stages d'été 2027 : Jane Street, Citadel, SIG (F22, F31, F32)
+- **2026-12-31** : Été 2027 encore ouverts, sans critère de diplôme : Jane Street QT + QR (Londres), Citadel Securities QT + QR, Citadel QR (Paris/Londres/Zurich), HRT, SIG, Jump QT Londres, Graham Capital
+- **2026-12-31** : Off-cycle au fil de l'eau : QRT Quant Developer (Paris), Squarepoint Intern QR (6 mois), CA-CIB Recherche Quantitative + Assistant quant AI, Engie GEMS Quant Researcher (réf. 75723)
 
 ## Échéances des 14 prochains jours
 
-- **2026-12-31** : Off-cycle au fil de l'eau : QRT Quant Developer (Paris), Squarepoint Intern QR (6 mois), CA-CIB Recherche Quantitative + Assistant quant AI, Engie GEMS Quant Researcher (réf. 75723)
-- **2026-12-31** : Été 2027 encore ouverts, sans critère de diplôme : Jane Street QT + QR (Londres), Citadel Securities QT + QR, Citadel QR (Paris/Londres/Zurich), HRT, SIG, Jump QT Londres, Graham Capital
 - **2027-01-03** : Barclays STS Londres : passer le test en ligne SHL (limite 04/01, lien dans le mail du 30/12)
 - **2027-01-05** : Amundi : Amundi : réouverture du site carrière, filtrer les stages quant de juin-juillet 2027 (F42)
 - **2027-01-05** : Crédit Agricole CIB : Site de recrutement fermé jusqu'au 04/01 : refaire la recherche (Expertise Financière et Technique, Risque, Transformation numérique & data ; France + Europe) (F04)
