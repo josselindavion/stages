@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 16 |
-| … dont cette semaine | 15 |
+| Candidatures envoyées | 17 |
+| … dont cette semaine | 16 |
 | Tests en ligne reçus | 1 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -68,6 +68,7 @@
 | 2026-12-30 | BNP Paribas CIB | Risk Quantitative Analyst Trainee (Risk Quantitative Research) | envoyé |
 | 2026-12-30 | Barclays | Sales, Trading and Structuring Off Cycle Internship Programme 2027 London (JR-0000124716) | test |
 | 2026-12-30 | Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | envoyé |
+| 2026-12-30 | CFM (Capital Fund Management) | Internship - Modeling Consumer Spending Patterns | envoyé |
 | 2026-12-23 | Goldman Sachs | 2027 Paris FICC & Equities Quantitative Strats Off-Cycle | envoyé |
 
 ## Offres repérées, à traiter
@@ -155,6 +156,7 @@
 | Flow Traders | Summer Trading Internship | 2027-07-01 | au fil de l'eau | https://job-boards.greenhouse.io/flowtraders/jobs/6033643 |
 | IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
+| CFM (Capital Fund Management) | Portfolio Engineering - Internship |  |  | https://jobs.cfm.com |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
@@ -163,7 +165,6 @@
 | Goldman Sachs | 2026-12-22 | https://higher.gs.com |
 | Candriam | 2026-12-22 | https://jobs.candriam.com |
 | TotalEnergies Trading & Shipping / Gas & Power | 2026-12-22 | https://jobs.totalenergies.com |
-| CFM (Capital Fund Management) | 2026-12-22 | https://jobs.cfm.com/go/Internship/9276655/ |
 | Jump Trading | 2026-12-22 | https://www.jumptrading.com/careers/ |
 | Man Group (Man AHL) | 2026-12-22 | https://www.man.com/graduate-programmes |
 | BlackRock | 2026-12-22 | https://careers.blackrock.com/category/students-and-graduates-jobs/45831/9022304/1 |
@@ -173,4 +174,5 @@
 | DGSE | 2026-12-22 | https://www.dgse.gouv.fr/sites/default/files/2026-06/focus_etudiants_2026.pdf |
 | BNP Paribas CIB | 2026-12-30 | https://group.bnpparibas/emploi-carriere |
 | Barclays | 2026-12-30 | https://search.jobs.barclays |
+| CFM (Capital Fund Management) | 2026-12-30 | https://jobs.cfm.com/go/Internship/9276655/ |
 | Citadel | 2026-12-30 | https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/ |
