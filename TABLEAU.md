@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 8 |
-| … dont cette semaine | 7 |
+| Candidatures envoyées | 9 |
+| … dont cette semaine | 8 |
 | Tests en ligne reçus | 0 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -55,6 +55,7 @@
 | 2026-12-30 | Jump Trading | Campus Quantitative Researcher (M1/M2 Intern) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 Paris FICC & Equities S&T Seasonal/Off-Cycle | envoyé |
 | 2026-12-30 | Man Group (Man AHL) | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | envoyé |
+| 2026-12-30 | Jump Trading | Campus Quantitative Trader (Intern) | envoyé |
 | 2026-12-30 | Maven Securities | Amsterdam Trader Summer Internship 2027 | envoyé |
 | 2026-12-30 | Quadrature Capital | Quant Developer Internship (pas de QR dans le formulaire) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
@@ -137,7 +138,6 @@
 | SIG Susquehanna | Quantitative Trading Internship 2027 | été 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/susquehanna/quantitative-trading-internship-london-2027-at36 |
 | DRW | Quantitative Trading Analyst Internship 2027 | été 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/drw/quantitative-trading-analyst-internship-london-2027-atib |
 | DRW | Quantitative Research Intern (2027) | été 2027 | au fil de l'eau | https://job-boards.greenhouse.io/drweng/jobs/7957756 |
-| Jump Trading | Quantitative Trader Internship 2027 | été 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/jump-trading/quantitative-trader-internship-london-2027-atfc |
 | Da Vinci Trading | Quant Trading Intern (May 2027) | mai 2027 | non indiquée | https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4746470101 |
 | Citadel Securities | Quantitative Trading - Intern (Europe) | été 2027 | non indiquée | https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/ |
 | Citadel Securities | Quantitative Research Analyst Intern - BS/MS (Europe) | été 2027 | non indiquée | https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/ |
