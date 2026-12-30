@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 11 |
-| … dont cette semaine | 10 |
+| Candidatures envoyées | 12 |
+| … dont cette semaine | 11 |
 | Tests en ligne reçus | 0 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -61,6 +61,7 @@
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 | EMEA | The Hague | Asset and Wealth Management Quantitative Strats | Seasonal/Off Cycle Internship | envoyé |
 | 2026-12-30 | BNP Paribas CIB | Risk Quantitative Analyst Trainee (Risk Quantitative Research) | envoyé |
+| 2026-12-30 | Barclays | Sales, Trading and Structuring Off Cycle Internship Programme 2027 London (JR-0000124716) | envoyé |
 | 2026-12-23 | Goldman Sachs | 2027 Paris FICC & Equities Quantitative Strats Off-Cycle | envoyé |
 
 ## Offres repérées, à traiter
@@ -68,7 +69,6 @@
 | Entreprise | Poste | Début | Date limite | Lien |
 |---|---|---|---|---|
 | Morgan Stanley | 2027 Sales & Trading Off-Cycle Internship | juillet 2027 | aucune (au fil de l'eau) | https://www.morganstanley.com/people/students-graduates |
-| Barclays | Sales, Trading and Structuring Off Cycle Internship 2027 | à proposer | aucune (au fil de l'eau) | https://search.jobs.barclays/en/job/paris/sales-trading-and-structuring-off-cycle-internship-programme-2027-paris/13015/100128639600 |
 | QRT | 2027 Internship Quantitative Research (and Trading) | juin 2027 | aucune (au fil de l'eau) | https://targetjobs.co.uk/jobs/2027-internship-quantitative-research-241547 |
 | Murex | Stages 3A Trading (MACS) et Quant (RL, volatilité locale) | 2027 |  | https://www.welcometothejungle.com/fr/companies/murex/jobs |
 | Cubist (Point72) | Quantitative Researcher – Intern | à proposer | aucune | https://careers.point72.com |
@@ -103,7 +103,6 @@
 | Capital Fund Management (CFM) | Predictive Modeling with Alternative Data – Internship | non indiquée | non indiquée | https://www.welcometothejungle.com/fr/companies/capital-fund-management/jobs/predictive-modeling-with-alternative-data-internship_paris |
 | Safran | Assistant Trader – Salle des marchés (Trésorerie & Financements) | non indiquée | non indiquée | https://www.safran-group.com/fr/offres/france/vanves/stage-assistant-trader-salle-marches-fh-189017 |
 | Macquarie | Off-cycle internships EMEA (programme générique, 3 à 6 mois) | toute l'année | au fil de l'eau | https://www.macquarie.com/fr/en/careers/graduates-and-interns.html |
-| Barclays | Quantitative Finance Associate Off Cycle Internship Programme 2027 | à fixer | au fil de l'eau (contradictoire) | https://www.brightnetwork.co.uk/graduate-jobs/barclays/quantitative-finance-associate-off-cycle-internship-programme-2027 |
 | Rothschild & Co | 2027 UK Rothschild & Co Redburn Sales Summer Intern programme | juin 2027 | au fil de l'eau | https://www.rothschildandco.com/fr/carrieres/etudiants-et-jeunes-diplomes/rechercher-un-programme/2027-uk-rothschild-co-redburn-sales-summer-intern-programme-london/ |
 | UniCredit | Structured Products Trading - Client Risk Management - Curricular Internship | non indiqué | non indiquée | https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Structured-Products-Trading-Client-Risk-Management-Curricular-Internship/70717 |
 | Morgan Stanley | Institutional Equities Off Cycle Internship 2027 - Transactional Management Group | janvier ou juillet 2027 | au fil de l'eau | https://www.brightnetwork.co.uk/graduate-jobs/morgan-stanley/institutional-equities-off-cycle-internship-2027 |
@@ -155,7 +154,6 @@
 | Entreprise | Dernière vérif. | Lien |
 |---|---|---|
 | Goldman Sachs | 2026-12-22 | https://higher.gs.com |
-| Barclays | 2026-12-22 | https://search.jobs.barclays |
 | Candriam | 2026-12-22 | https://jobs.candriam.com |
 | TotalEnergies Trading & Shipping / Gas & Power | 2026-12-22 | https://jobs.totalenergies.com |
 | CFM (Capital Fund Management) | 2026-12-22 | https://jobs.cfm.com/go/Internship/9276655/ |
@@ -168,3 +166,4 @@
 | DWS | 2026-12-22 | https://www.dws-earlycareers.groupgti.com |
 | DGSE | 2026-12-22 | https://www.dgse.gouv.fr/sites/default/files/2026-06/focus_etudiants_2026.pdf |
 | BNP Paribas CIB | 2026-12-30 | https://group.bnpparibas/emploi-carriere |
+| Barclays | 2026-12-30 | https://search.jobs.barclays |
