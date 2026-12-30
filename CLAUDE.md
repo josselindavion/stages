@@ -35,3 +35,10 @@ chiffres de ce dépôt : messages envoyés, réponses, appels, candidatures dép
 **Réseau Mines ParisTech Alumni :** pas d'export possible. Josselin cherche lui-même une entreprise dans l'annuaire,
 ouvre chaque résultat et note qui y travaille ; c'est à Claude de lui dire **quelles entreprises chercher**, dans
 quel ordre.
+
+## Lettres : style (décision du 30/12)
+
+Chaque lettre doit sonner écrite par Josselin, pas par une IA. Phrases simples et factuelles, longueurs variées ;
+pas de formule choc en fin de paragraphe, pas de « not X but Y », pas de révélation après deux-points, pas
+d'énumération en trois temps, pas de tiret long, pas de mots creux (*passionate, drive, thrive, draws me, journey*) ;
+des faits concrets et des chiffres plutôt que des jugements ; rien sur sa façon de travailler qu'il n'a pas dit lui-même.
