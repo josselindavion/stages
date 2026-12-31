@@ -56,6 +56,7 @@
 - **2027-01-10** : Kepler Cheuvreux : Recrute en continu sur Teamtailor (Paris, Nyon, Zurich : produits structurés, execution quant) ; offres actuelles démarrent déc. 2026 ; revérifier (F37)
 - **2027-01-10** : Oddo BHF : 31/12 : rien en marchés (ECM, M&A janv. 2027) ; revérifier (F55)
 - **2027-01-10** : Optiver : Optiver FutureFocus Quants (diplômés 2029), après préparation des tests (F29)
+- **2027-01-10** : RockFi : Stage Analyste Produits structurés (début 01/02/2027, challenge b2ideas) trop tôt ; guetter l'offre suivante ou candidature spontanée pour juin (F164)
 - **2027-01-10** : Rothschild & Co Asset Management : Rothschild & Co AM, session de juillet 2027 (F46)
 - **2027-01-10** : Société Générale CIB : Alerte e-mail SG (BFI, stage, IdF) ; guetter Assistant Sales Produits Structurés, Validation de modèles, Risques de marché pour juin 2027 (F02)
 - **2027-01-10** : UBS : UBS Internship Program Suisse, début sept. 2027 (candidatures janv.–mars, 3 max par an) (F14)
