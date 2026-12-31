@@ -12,9 +12,9 @@
 | Entretiens | 0 |
 | Offres reçues | 0 |
 | Refus | 0 |
-| Messages envoyés à des contacts | 29 |
-| Réponses de contacts | 20 |
-| Appels faits | 11 |
+| Messages envoyés à des contacts | 30 |
+| Réponses de contacts | 21 |
+| Appels faits | 12 |
 
 ## Rappels en retard ou du jour (à faire ou à cocher dans `rappels.csv`)
 
