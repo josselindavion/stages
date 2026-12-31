@@ -159,6 +159,7 @@
 | IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
 | CFM (Capital Fund Management) | Portfolio Engineering - Internship |  |  | https://jobs.cfm.com |
+| Morgan Stanley | 2027 Quantitative Finance Developer Internship Program (n° 21537) |  |  | https://www.morganstanley.com/careers/students-graduates/opportunities |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
