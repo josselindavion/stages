@@ -48,3 +48,5 @@ des faits concrets et des chiffres plutôt que des jugements ; rien sur sa faço
 **Paragraphe ETH (30/12) :** le cœur du stage est l'automatisation des pipelines d'essais et la recherche d'efficacité ; le solveur de plans de découpe n'est qu'un exemple, jamais présenté comme le travail principal. Phrase de référence : « my main work has been to automate the lab's testing pipelines and make them more efficient. For example, I automated specimen measurement […] and wrote an optimisation solver for cutting plans that the lab now uses […] ».
 
 **Visa (31/12) :** ne plus écarter une offre parce qu'elle demande un visa (Londres, États-Unis, Hong Kong…). L'Europe (UE, Suisse) passe en priorité seulement quand il faut choisir (candidatures limitées par saison, vœux GS…).
+
+**Revérifications (31/12) :** une offre ou un site fermé se revérifie dans 10 jours au plus, jamais « dans un mois » ou « en février ».
