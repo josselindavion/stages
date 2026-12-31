@@ -172,6 +172,7 @@
 | HSBC | Hong Kong Student Work Placement 2027 | 2027-07-06 | 2027-04-30 | https://www.hsbc.com/careers/students-and-graduates |
 | Deutsche Bank | Latam GEM Credit Flow Corporate Intern (R0452242) |  |  | https://careers.db.com |
 | Deutsche Bank | Internship in Investment Bank: Global Markets (Sales/Trading/Structuring/Financing) 2027 |  |  | https://www.jobteaser.com/fr/job-offers/f632dabb-e653-437e-84b3-92e0aa99cf9f |
+| UBS | 2027 Internship – Forward Deployed AI Engineer (348342BR) | 2027-07-01 |  | https://www.ubs.com/global/en/careers/early-careers.html |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
