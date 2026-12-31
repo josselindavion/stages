@@ -12,7 +12,7 @@
 | Entretiens | 0 |
 | Offres reçues | 0 |
 | Refus | 0 |
-| Messages envoyés à des contacts | 30 |
+| Messages envoyés à des contacts | 31 |
 | Réponses de contacts | 21 |
 | Appels faits | 12 |
 
