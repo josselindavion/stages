@@ -40,6 +40,7 @@
 
 ## Échéances des 14 prochains jours
 
+- **2027-01-02** : Marex (Marex Solutions / Algo & Flow) : Stage Autocallables Vega Hedging fermé ; Milan (italien) écarté ; voir « Quantitative Researcher » Paris + marex.com/careers ; candidature spontanée ciblée via LinkedIn (F149)
 - **2027-01-03** : Barclays STS Londres : passer le test en ligne SHL (limite 04/01, lien dans le mail du 30/12)
 - **2027-01-05** : Amundi : Amundi : réouverture du site carrière, filtrer les stages quant de juin-juillet 2027 (F42)
 - **2027-01-05** : Crédit Agricole CIB : Site de recrutement fermé jusqu'au 04/01 : refaire la recherche (Expertise Financière et Technique, Risque, Transformation numérique & data ; France + Europe) (F04)
