@@ -1,4 +1,4 @@
-# Appel avec Benjamin GREPT — novembre 2026 (date non notée)
+# Appel avec Benjamin GREPT — vers le 24/11/2026 (16 min, appel WhatsApp)
 
 - **Qui :** ancien des Mines (P21), recherche quant chez BNP Paribas
 - **Comment on s'est connectés :** SMS du fichier des stages (C007), le 15/11
@@ -19,12 +19,15 @@
 
 | Contact proposé | Rôle | Comment le joindre | Fait ? |
 |---|---|---|---|
-| Ancien responsable BNP parti chez QRT (nom à demander) | recrutait des anciens des Mines à BNP ; aujourd'hui chez QRT | demander son nom et son contact à Benjamin | non |
+| Chafik CHOUKRI | ancien manager BNP, aujourd'hui chez QRT | prenom.nom@qube-rt.com | non |
+| Aziz AGREBI (P21) | QRT | prenom.nom@qube-rt.com | non |
+| Raphaël ZAGHROUN (P21) | QRT | prenom.nom@qube-rt.com | non |
+| Pierre CLAUDET (P21) | Squarepoint (selon Benjamin) | voir C006 | non |
 
 ## Actions
 
-- [ ] SMS à Benjamin (vœux + demande du nom et du contact du responsable parti chez QRT)
-- [ ] Puis mail à ce responsable, en citant Benjamin s'il est d'accord
+- [x] Contacts QRT obtenus (message de Benjamin après l'appel)
+- [ ] Décider ensemble qui contacter chez QRT, et quand (début janvier : rien ne bouge pendant les fêtes, selon Benjamin)
 
 ## Ce que ça change pour ma recherche
 
