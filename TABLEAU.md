@@ -182,6 +182,8 @@
 | Candriam | Quant Research Analyst – 6-months Internship (Equity Market Neutral) |  |  |  |
 | Euronext | Quant Analyst Intern – ETF (R29496) |  |  |  |
 | CFM | Quantitative Research Intern – Roughness Models |  |  |  |
+| HSBC | Stage en Front Office – Ingénierie Financière (69673) |  | 2027-01-31 | portal.careers.hsbc.com |
+| HSBC | Stage Ingénieur Financier Quantitatif (titre à compléter) |  |  | portal.careers.hsbc.com |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
