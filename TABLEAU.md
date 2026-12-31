@@ -170,6 +170,7 @@
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
 | CFM (Capital Fund Management) | Portfolio Engineering - Internship |  |  | https://jobs.cfm.com |
 | HSBC | Hong Kong Student Work Placement 2027 | 2027-07-06 | 2027-04-30 | https://www.hsbc.com/careers/students-and-graduates |
+| Deutsche Bank | Latam GEM Credit Flow Corporate Intern (R0452242) |  |  | https://careers.db.com |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
