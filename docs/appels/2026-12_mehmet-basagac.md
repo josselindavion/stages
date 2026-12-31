@@ -11,7 +11,7 @@
 - Envoyer beaucoup de messages en postulant : contacter un grand nombre de personnes, surtout celles avec qui j'ai un lien (école ou autre), pour décrocher des appels.
 
 **Les entretiens en banque**
-- Entretiens type « The Candidate » (à préciser).
+- Pour se faire une idée des entretiens : l'émission YouTube « The Candidate », où des professionnels de la finance font passer des oraux à des étudiants de grandes écoles.
 - Montrer que je suis intéressé.
 - Théorie du Hull.
 - Culture macro générale.
@@ -25,7 +25,7 @@
 
 | Contact proposé | Rôle | Comment le joindre | Fait ? |
 |---|---|---|---|
-| (aucun noté) |  |  |  |
+| Pierre CLAUDET (C006) | SG, desk de trading exotiques ; ex-Milliman | SMS 06 58 66 33 49 (message du 15/11 sans réponse) | relance à faire en citant Mehmet |
 
 ## Actions
 
