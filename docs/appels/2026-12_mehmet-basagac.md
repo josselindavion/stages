@@ -25,7 +25,7 @@
 
 | Contact proposé | Rôle | Comment le joindre | Fait ? |
 |---|---|---|---|
-| Pierre CLAUDET (C006) | SG, desk de trading exotiques ; ex-Milliman | SMS 06 58 66 33 49 (message du 15/11 sans réponse) | relance à faire en citant Mehmet |
+| Pierre CLAUDET (C006) | SG, desk de trading exotiques ; ex-Milliman | SMS 06 58 66 33 49 (message du 15/11 sans réponse) | à décider ensemble (pas de message pour l'instant) |
 
 ## Actions
 
