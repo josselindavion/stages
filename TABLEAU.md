@@ -6,8 +6,8 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Candidatures envoyées | 17 |
-| … dont cette semaine | 16 |
+| Candidatures envoyées | 18 |
+| … dont cette semaine | 17 |
 | Tests en ligne reçus | 1 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
@@ -55,6 +55,7 @@
 
 | Envoyée le | Entreprise | Poste | Statut |
 |---|---|---|---|
+| 2026-12-31 | Morgan Stanley | 2027 Quantitative Finance Developer Internship Program (n° 21537) | envoyé |
 | 2026-12-30 | Jump Trading | Campus Quantitative Researcher (M1/M2 Intern) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 Paris FICC & Equities S&T Seasonal/Off-Cycle | envoyé |
 | 2026-12-30 | Man Group (Man AHL) | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | envoyé |
@@ -159,7 +160,6 @@
 | IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
 | CFM (Capital Fund Management) | Portfolio Engineering - Internship |  |  | https://jobs.cfm.com |
-| Morgan Stanley | 2027 Quantitative Finance Developer Internship Program (n° 21537) |  |  | https://www.morganstanley.com/careers/students-graduates/opportunities |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
