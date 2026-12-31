@@ -49,6 +49,7 @@
 - **2027-01-10** : BNP Paribas CIB : Alerte « Global Markets » + Stage ; revérifier (offres pour juin attendues janv.-avr.) (F01)
 - **2027-01-10** : BofA Securities : Aucun stage Global Markets ouvert au 31/12 (seulement apprenticeships UK) ; revérifier (F09)
 - **2027-01-10** : Citi : Plus de Placement Analyst ni de Summer Analyst Markets au 31/12 ; Citi Research Summer London ouvert (hors cible ?) ; revérifier (F11)
+- **2027-01-10** : HSBC Continental Europe : Revérifier offres Markets Europe ; décider HK Work Placement (1 candidature par cycle) (F05)
 - **2027-01-10** : J.P. Morgan : Programmes Markets (seasonal + summer) fermés au 31/12 ; revérifier (F06)
 - **2027-01-10** : Optiver : Optiver FutureFocus Quants (diplômés 2029), après préparation des tests (F29)
 - **2027-01-10** : Rothschild & Co Asset Management : Rothschild & Co AM, session de juillet 2027 (F46)
@@ -168,6 +169,7 @@
 | IMC Trading | Quantitative Trader Intern | 2027-06-28 |  | https://job-boards.greenhouse.io/imc/jobs/4936262101 |
 | Jane Street | Quantitative Researcher Internship, June-September | juin 2027 |  | https://janestreet.com/join-jane-street/position/7524506002 |
 | CFM (Capital Fund Management) | Portfolio Engineering - Internship |  |  | https://jobs.cfm.com |
+| HSBC | Hong Kong Student Work Placement 2027 | 2027-07-06 | 2027-04-30 | https://www.hsbc.com/careers/students-and-graduates |
 
 ## Sites que Josselin vérifie lui-même (priorité haute, les moins récemment vérifiés d'abord)
 
