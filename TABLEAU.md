@@ -13,8 +13,8 @@
 | Offres reçues | 0 |
 | Refus | 0 |
 | Messages envoyés à des contacts | 29 |
-| Réponses de contacts | 19 |
-| Appels faits | 10 |
+| Réponses de contacts | 20 |
+| Appels faits | 11 |
 
 ## Rappels en retard ou du jour (à faire ou à cocher dans `rappels.csv`)
 
