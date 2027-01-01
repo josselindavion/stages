@@ -1,4 +1,4 @@
-# Tableau de bord des stages (2026-12-31)
+# Tableau de bord des stages (2027-01-01)
 
 > Fichier généré par `python scripts/tableau.py`. Ne pas le modifier à la main.
 
@@ -11,7 +11,7 @@
 | Tests en ligne reçus | 1 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
-| Refus | 0 |
+| Refus | 1 |
 | Messages envoyés à des contacts | 32 |
 | Réponses de contacts | 22 |
 | Appels faits | 12 |
@@ -65,6 +65,7 @@
 - **2027-01-10** : Vérifier à la main : CFM (7 stages), Candriam 2026-459, TotalEnergies Genève (3 offres), Statkraft, BlackRock off-cycle (décider), Citadel (créneau sept.-déc.)
 - **2027-01-12** : Marshall Wace : Quantitative Research Internship – London – 2027 (offre O054, repérée)
 - **2027-01-12** : Marshall Wace QR Internship été 2027 (12 h GMT ; diplôme 2028 demandé, tenter quand même)
+- **2027-01-15** : Début de la veille hebdomadaire BNP / SG / CA-CIB / Citi / Kepler Cheuvreux / Leonteq / Nomura pour un début juin–sept. 2027 (jusqu'en mai) ; SG publie 3 à 7 semaines avant le début
 
 ## Candidatures en cours
 
@@ -77,7 +78,6 @@
 | 2026-12-30 | Squarepoint Capital | Intern Quant Researcher | envoyé |
 | 2026-12-30 | Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | envoyé |
 | 2026-12-30 | Jump Trading | Campus Quantitative Trader (Intern) | envoyé |
-| 2026-12-30 | Maven Securities | Amsterdam Trader Summer Internship 2027 | envoyé |
 | 2026-12-30 | Citadel | Quantitative Trading - Intern (Europe) | envoyé |
 | 2026-12-30 | Citadel | Quantitative Research Analyst Intern - BS/MS (Europe) | envoyé |
 | 2026-12-30 | Quadrature Capital | Quant Developer Internship (pas de QR dans le formulaire) | envoyé |
