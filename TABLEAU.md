@@ -11,7 +11,7 @@
 | Tests en ligne reçus | 1 |
 | Entretiens | 0 |
 | Offres reçues | 0 |
-| Refus | 1 |
+| Refus | 2 |
 | Messages envoyés à des contacts | 32 |
 | Réponses de contacts | 22 |
 | Appels faits | 12 |
@@ -74,7 +74,6 @@
 | 2026-12-31 | Morgan Stanley | 2027 Quantitative Finance Developer Internship Program (n° 21537) | envoyé |
 | 2026-12-30 | Jump Trading | Campus Quantitative Researcher (M1/M2 Intern) | envoyé |
 | 2026-12-30 | Goldman Sachs | 2027 Paris FICC & Equities S&T Seasonal/Off-Cycle | envoyé |
-| 2026-12-30 | Man Group (Man AHL) | 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) | envoyé |
 | 2026-12-30 | Squarepoint Capital | Intern Quant Researcher | envoyé |
 | 2026-12-30 | Citadel | Quantitative Research Analyst Intern – BS/MS (Europe) | envoyé |
 | 2026-12-30 | Jump Trading | Campus Quantitative Trader (Intern) | envoyé |
