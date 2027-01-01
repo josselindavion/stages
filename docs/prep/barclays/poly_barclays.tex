@@ -1,0 +1,293 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage{amssymb}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+\definecolor{bleu}{HTML}{00395D}
+\definecolor{ciel}{HTML}{00AEEF}
+\definecolor{gris}{HTML}{F2F4F7}
+\definecolor{vert}{HTML}{2E7D32}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=1pt,topsep=2pt}
+
+\titleformat{\section}{\Large\bfseries\color{bleu}}{}{0pt}{}[{\color{ciel}\titlerule[1pt]}]
+\titlespacing*{\section}{0pt}{10pt}{8pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\color{bleu} Barclays -- entraînement au test cognitif}
+\rhead{\small\color{bleu} Josselin Davion-Jouffre}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newtcolorbox{exo}[2]{enhanced,breakable=false,colback=white,colframe=bleu,
+  boxrule=0.6pt,arc=2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  title={\textbf{#1}\hfill\small #2},fonttitle=\color{white},colbacktitle=bleu,
+  before skip=6pt,after skip=6pt}
+
+\newtcolorbox{methode}[1]{enhanced,colback=gris,colframe=ciel,boxrule=0.6pt,arc=2mm,
+  left=3mm,right=3mm,title={\textbf{#1}},fonttitle=\color{bleu},colbacktitle=gris,
+  coltitle=bleu,before skip=6pt,after skip=6pt}
+
+\newcommand{\question}[1]{\par\smallskip\textbf{\color{bleu}Question :} #1}
+\newcommand{\rep}[2]{\par\textbf{\color{bleu}#1}\quad #2\par\smallskip}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color{bleu} Poly d'exercices : pourcentages et classements}\\[4pt]
+{\large Préparation au test cognitif Barclays (format SHL Verify G+)}\\[2pt]
+{\small 18 exercices \quad·\quad 1 minute par exercice \quad·\quad corrigé en fin de document}
+\end{center}
+
+\begin{methode}{Mode d'emploi}
+\begin{itemize}
+\item \textbf{Matériel} : calculatrice, feuille et stylo (autorisés au vrai test).
+\item \textbf{Conditions} : chrono lancé, aucun coup d'œil au corrigé avant d'avoir fini une partie entière.
+\item \textbf{Objectif} : 8/10 en partie A et 7/8 en partie B, le tout en moins de 20 minutes.
+\end{itemize}
+\end{methode}
+
+\begin{minipage}[t]{0.49\textwidth}
+\begin{methode}{Méthode : pourcentages}
+\begin{enumerate}
+\item Calcule d'abord \textbf{tous les montants} (total et parts).
+\item Convertis ensuite : part / total \textbf{de la même barre}.
+\item Hausse de $x$ \% : nouveau = ancien $\times (1+x)$. Pour retrouver l'ancien, on \textbf{divise}.
+\item Points de \% $\neq$ \% : 20 \% $\to$ 25 \% = +5 points, mais +25 \%.
+\item Camembert : une inconnue sur la part de référence, puis « somme = 100 ».
+\end{enumerate}
+\end{methode}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\begin{methode}{Méthode : classements}
+\begin{enumerate}
+\item Classement chiffré : pars de la seule valeur connue, calcule dans l'ordre des dépendances.
+\item Demande-toi d'abord si l'ordre se déduit \textbf{sans calcul}.
+\item Puzzle d'ordre : commence par la contrainte qui laisse \textbf{le moins de choix}, puis teste les cas et élimine.
+\item Un total donné sert souvent de \textbf{vérification}.
+\end{enumerate}
+\end{methode}
+\end{minipage}
+
+\section*{Partie A -- Pourcentages (histogrammes et camemberts)}
+
+Histogramme : donne la \textbf{hauteur de chaque barre} (le total) et la \textbf{répartition en \%} à l'intérieur. Camembert : donne le \textbf{\% de chaque part}.
+
+\begin{exo}{A1. Chiffre d'affaires par région}{histogramme, en millions de \$}
+\begin{itemize}
+\item Le chiffre d'affaires total était de 200 au trimestre 1.
+\item Le total du trimestre 2 est 10 \% plus élevé qu'au trimestre 1.
+\item Le Nord a réalisé 130 au trimestre 1.
+\item Le Sud a augmenté de 29 entre le trimestre 1 et le trimestre 2.
+\end{itemize}
+\question{hauteur des barres T1 et T2, et \% Nord / Sud dans chacune.}
+\end{exo}
+
+\begin{exo}{A2. Trajets domicile-travail}{histogramme, en milliers de personnes}
+\begin{itemize}
+\item Le nombre de cyclistes a augmenté de 20 \% entre l'année 1 et l'année 2.
+\item 30\,000 personnes allaient au travail à vélo en année 2.
+\item 75\,000 personnes allaient au travail en voiture en année 1.
+\item Il y avait 25\,000 personnes de plus au total en année 2 qu'en année 1.
+\end{itemize}
+\question{hauteur des barres (année 1, année 2), et \% voiture / vélo dans chacune.}
+\end{exo}
+
+\begin{exo}{A3. Répartition d'un portefeuille}{camembert}
+\begin{itemize}
+\item Le fonds A représente 3 fois la part du fonds D.
+\item Le fonds B représente 2 fois la part du fonds D.
+\item Le fonds C représente 4 points de pourcentage de plus que le fonds B.
+\end{itemize}
+\question{\% de A, B, C et D.}
+\end{exo}
+
+\begin{exo}{A4. Budget d'une équipe}{camembert}
+\begin{itemize}
+\item Le marketing représente 40 \% du budget.
+\item L'informatique reçoit la moitié du budget marketing.
+\item Les RH reçoivent 5 points de pourcentage de moins que l'informatique.
+\item Les opérations reçoivent le reste. Le budget total est de 2,4 millions d'euros.
+\end{itemize}
+\question{\% de chaque poste, puis montant des opérations en euros.}
+\end{exo}
+
+\begin{exo}{A5. Ventes de deux produits}{histogramme, en milliers d'unités}
+\begin{itemize}
+\item 80\,000 unités ont été vendues au total en année 1.
+\item Le produit X représentait 50 \% des ventes de l'année 1.
+\item En année 2, les ventes de X ont baissé de 4\,000 unités.
+\item En année 2, les ventes de Y ont augmenté de 50 \%.
+\end{itemize}
+\question{hauteur des deux barres, et \% X / Y dans chacune.}
+\end{exo}
+
+\begin{exo}{A6. Part de marché}{calcul}
+\begin{itemize}
+\item La part de marché de l'entreprise Z est passée de 20 \% à 25 \%.
+\item Sur la même période, le marché total est passé de 500 à 600 millions d'euros.
+\end{itemize}
+\question{(a) de combien de points la part de Z a-t-elle augmenté ? (b) de combien de \% son chiffre d'affaires a-t-il augmenté ?}
+\end{exo}
+
+\begin{exo}{A7. Retrouver la valeur de départ}{calcul}
+\begin{itemize}
+\item Après une hausse de 25 \%, les ventes atteignent 150\,000 €.
+\item Après une baisse de 20 \%, un autre produit se vend 96\,000 €.
+\end{itemize}
+\question{valeur de départ de chacun.}
+\end{exo}
+
+\begin{exo}{A8. Équipe de vente}{camembert}
+\begin{itemize}
+\item E réalise 25 \% des ventes totales.
+\item F réalise la moitié des ventes de E.
+\item H réalise 10 \% des ventes totales.
+\item G réalise autant que F et H réunis. I réalise le reste.
+\end{itemize}
+\question{\% de E, F, G, H et I.}
+\end{exo}
+
+\begin{exo}{A9. Effectifs par bureau}{histogramme, en personnes}
+\begin{itemize}
+\item Le bureau de Paris compte 240 personnes, dont 75 \% d'ingénieurs.
+\item Le bureau de Zurich compte 60 personnes de plus que Paris.
+\item Zurich compte 30 ingénieurs de plus que Paris.
+\end{itemize}
+\question{hauteur des deux barres, et \% ingénieurs / non-ingénieurs dans chacune.}
+\end{exo}
+
+\begin{exo}{A10. Rendement d'un portefeuille}{calcul}
+\begin{itemize}
+\item 30 \% en obligations, qui ont rapporté +4 \%.
+\item 50 \% en actions, qui ont perdu 2 \%.
+\item 20 \% en liquidités, qui ont rapporté +1 \%.
+\end{itemize}
+\question{rendement total du portefeuille.}
+\end{exo}
+
+\newpage
+\section*{Partie B -- Classements}
+
+Lis bien le sens demandé : du plus grand au plus petit, ou l'inverse.
+
+\begin{exo}{B1. Ventes de l'équipe}{1 = le plus \;\; 5 = le moins}
+\begin{itemize}
+\item Ana a vendu 120 unités.
+\item Ben a vendu 25 \% de plus qu'Ana.
+\item Chloé a vendu 40 unités de moins que Ben.
+\item David a vendu la moitié de Ben, plus 50 unités.
+\item Eva a vendu plus que Ben.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B2. Projets terminés}{1 = le plus \;\; 5 = le moins}
+\begin{itemize}
+\item Karim a terminé 40 projets.
+\item Léa a terminé 25 \% de plus que Karim.
+\item Marc a terminé 90 \% de ce qu'a terminé Léa.
+\item Nina a terminé autant que Karim et Marc réunis, moins 30.
+\item Omar a terminé 20 \% de moins que Nina.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B3. Chaises montées}{1 = le moins \;\; 5 = le plus}
+\begin{itemize}
+\item L'équipe a monté 491 chaises au total.
+\item Paul a monté 60 chaises.
+\item Quentin a monté 3 fois ce qu'a monté Paul, moins 40.
+\item Rita a monté la moitié de ce qu'a monté Quentin.
+\item Sam a monté 30 \% de plus que Rita.
+\item Tom a monté autant que Paul et Rita réunis.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B4. Participants à une conférence}{1 = le plus \;\; 7 = le moins}
+\begin{itemize}
+\item L'entreprise D envoie 20 personnes.
+\item E envoie deux fois plus de personnes que D.
+\item F envoie autant de personnes que D et C réunies.
+\item C envoie moins de personnes que D, mais plus que B.
+\item A envoie 2 personnes de moins que B.
+\item G envoie la moitié des personnes de E, plus 1.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B5. Ordre des présentations}{1 = en premier \;\; 6 = en dernier}
+Départements : Alpha, Beta, Gamma, Delta, Epsilon, Zeta.
+\begin{itemize}
+\item Beta est l'un des deux présentateurs du milieu.
+\item Zeta présente juste après Alpha.
+\item Gamma présente après Beta, mais pas en dernier.
+\item Delta présente avant Alpha.
+\item Epsilon présente après Gamma.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B6. Importance des clients}{1 = le plus important \;\; 6 = le moins}
+Entreprises : P, Q, R, S, T, U.
+\begin{itemize}
+\item P et Q sont en 2e ou en 4e place.
+\item S et U sont chacun dans l'une des deux dernières places.
+\item R est à la même distance de T que de U.
+\item P n'est pas à côté de U.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B7. Ordre d'arrivée}{1 = en premier \;\; 5 = en dernier}
+Personnes : Ali, Bea, Cyr, Dan, Eve.
+\begin{itemize}
+\item Ali est arrivé exactement au milieu.
+\item Eve est arrivée avant Ali, mais pas en premier.
+\item Bea est arrivée après Dan.
+\item Cyr est arrivé avant Dan.
+\end{itemize}
+\end{exo}
+
+\begin{exo}{B8. Jours de congé restants}{1 = le plus \;\; 5 = le moins}
+\begin{itemize}
+\item Hugo a 12 jours.
+\item Iris a 75 \% des jours de Hugo.
+\item Jade a deux fois les jours d'Iris, moins 5.
+\item Kim a le tiers des jours de Hugo et d'Iris réunis.
+\item Leo a 50 \% de jours de plus que Kim.
+\end{itemize}
+\end{exo}
+
+\newpage
+\section*{Corrigé -- Partie A}
+
+\rep{A1.}{T1 = \textbf{200} : Nord 130 $\to$ \textbf{65 \%}, Sud 70 $\to$ \textbf{35 \%}. T2 = 200 $\times$ 1,1 = \textbf{220} : Sud 70 + 29 = 99 $\to$ \textbf{45 \%}, Nord 121 $\to$ \textbf{55 \%}.}
+\rep{A2.}{Vélo année 1 = 30\,000 / 1,2 = 25\,000 (on divise pour défaire la hausse). Année 1 = 25 + 75 = \textbf{100} : voiture \textbf{75 \%}, vélo \textbf{25 \%}. Année 2 = \textbf{125} : vélo 30 $\to$ \textbf{24 \%}, voiture 95 $\to$ \textbf{76 \%}. \emph{Piège : les cyclistes augmentent, mais leur part baisse.}}
+\rep{A3.}{D = $d$, A = $3d$, B = $2d$, C = $2d+4$. Somme : $8d + 4 = 100$, donc $d = 12$. \textbf{A 36 \%, B 24 \%, C 28 \%, D 12 \%.}}
+\rep{A4.}{Marketing \textbf{40 \%}, informatique \textbf{20 \%}, RH \textbf{15 \%}, opérations 100 $-$ 75 = \textbf{25 \%}. Opérations = 25 \% $\times$ 2,4 M€ = \textbf{600\,000 €}.}
+\rep{A5.}{Année 1 = \textbf{80} : X \textbf{50 \%}, Y \textbf{50 \%}. Année 2 : X = 36, Y = 40 $\times$ 1,5 = 60, total \textbf{96} : X \textbf{37,5 \%}, Y \textbf{62,5 \%}.}
+\rep{A6.}{(a) \textbf{+5 points}. (b) Chiffre d'affaires : 20 \% $\times$ 500 = 100 M€, puis 25 \% $\times$ 600 = 150 M€, soit \textbf{+50 \%}. \emph{Piège : +5 points $\neq$ +5 \%.}}
+\rep{A7.}{150\,000 / 1,25 = \textbf{120\,000 €} ; 96\,000 / 0,8 = \textbf{120\,000 €}. \emph{Retirer 25 \% de 150\,000 donnerait 112\,500 : faux.}}
+\rep{A8.}{E \textbf{25 \%}, F \textbf{12,5 \%}, H \textbf{10 \%}, G = 12,5 + 10 = \textbf{22,5 \%}, I = 100 $-$ 70 = \textbf{30 \%}.}
+\rep{A9.}{Paris = \textbf{240} : ingénieurs 180 (\textbf{75 \%}), autres 60 (\textbf{25 \%}). Zurich = \textbf{300} : ingénieurs 210 (\textbf{70 \%}), autres 90 (\textbf{30 \%}).}
+\rep{A10.}{$0{,}3 \times 4 + 0{,}5 \times (-2) + 0{,}2 \times 1 = 1{,}2 - 1 + 0{,}2 =$ \textbf{+0,4 \%}. \emph{La moyenne simple (1 \%) est fausse : elle ignore les poids.}}
+
+\section*{Corrigé -- Partie B}
+
+\rep{B1.}{Ben = 150, Chloé = 110, David = 75 + 50 = 125, Eva $>$ 150. \textbf{Eva 1, Ben 2, David 3, Ana 4, Chloé 5.}}
+\rep{B2.}{Léa = 50, Marc = 45, Nina = 40 + 45 $-$ 30 = 55, Omar = 55 $\times$ 0,8 = 44. \textbf{Nina 1, Léa 2, Marc 3, Omar 4, Karim 5.} \emph{Piège : Marc (45) et Omar (44) sont très proches.}}
+\rep{B3.}{Quentin = 180 $-$ 40 = 140, Rita = 70, Sam = 91, Tom = 130. Vérification : 60 + 140 + 70 + 91 + 130 = 491. \textbf{Paul 1, Rita 2, Sam 3, Tom 4, Quentin 5.}}
+\rep{B4.}{E = 40, G = 21. A = B $-$ 2 $\geq$ 1, donc B $\geq$ 3 et C $\geq$ 4 : F = 20 + C est entre 24 et 39, donc sous E et au-dessus de G. \textbf{E 1, F 2, G 3, D 4, C 5, B 6, A 7.} \emph{Aucun calcul exact de C n'est nécessaire.}}
+\rep{B5.}{Beta est en 3 ou 4. Avec Beta = 3, on ne peut jamais placer la paire Alpha-Zeta avec Delta avant, puis Gamma et Epsilon après. Donc Beta = 4, Gamma = 5, Epsilon = 6 ; Alpha-Zeta en 2-3 ; Delta en 1. \textbf{Delta 1, Alpha 2, Zeta 3, Beta 4, Gamma 5, Epsilon 6.}}
+\rep{B6.}{P, Q en 2 et 4 ; S, U en 5 et 6 ; donc R, T en 1 et 3. Si R = 1, il faudrait U = 3 : impossible. Donc R = 3, T = 1, et U est à 2 places de R : U = 5, S = 6. P n'est pas à côté de U, donc P = 2, Q = 4. \textbf{T 1, P 2, R 3, Q 4, U 5, S 6.}}
+\rep{B7.}{Ali = 3. Eve avant Ali sans être première : Eve = 2. Restent 1, 4, 5 avec Cyr $<$ Dan $<$ Bea. \textbf{Cyr 1, Eve 2, Ali 3, Dan 4, Bea 5.}}
+\rep{B8.}{Iris = 9, Jade = 18 $-$ 5 = 13, Kim = (12 + 9) / 3 = 7, Leo = 10,5. \textbf{Jade 1, Hugo 2, Leo 3, Iris 4, Kim 5.}}
+
+\end{document}
