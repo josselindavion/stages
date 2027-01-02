@@ -62,3 +62,18 @@ Les choix en bleu sur les captures ne sont pas les vraies réponses de Josselin 
 57. I use social networks to share positive messages about my organization / I give informal feedback to other people on a regular basis / I usually figure things out for myself without asking for help
 58. I do well in situations in which no clear instruction is given / I explore all possible avenues when acquiring information / I make suggestions to other people about how they could develop themselves
 59. I am quick to come up with ways to solve problems / I am committed to producing work that is as close to perfect as possible / I can easily start conversations with strangers
+60. People often come to me with technical questions relating to my area of expertise / Often I succeed in predicting the reactions of other people / I cultivate good business relations with many different people
+61. I accept people who stand for a point of view that is different from mine / I am successful when working on multiple tasks at once / I follow up with potential business leads
+62. I actively take on appropriate responsibility when things go wrong at work / I interact with my audience when presenting / I seek out new technology that might be relevant to my work
+63. I promote the benefits of having a diverse team / I make decisions on divisive issues when needed / I understand spoken information
+64. I adjust well when asked to take new approaches to my work / I give well-reasoned responses to objections / I promote how my organization can do good in the wider community
+65. I help other people to resolve disagreements / I can quickly arrange data in a logical order / I follow new trends and developments in my field very closely
+66. I consider different angles when looking at an issue / I meet deadlines / I deal with customer requests promptly
+67. I share my knowledge with others / I remain calm when dealing with pressure / I often lead groups
+68. People always have confidence in what I have to say / I always acknowledge my mistakes / I gather information from reliable sources before making any decisions
+69. I assess potential risks when making business decisions / I complete my work tasks successfully / I am aware of how other business units work in my organization
+70. I adapt well to different situations / I understand new concepts easily / I remain fair and objective when providing feedback to other people
+71. I bring people together to agree on a course of action / I usually organize information with a high degree of accuracy / I usually share my expertise with other people
+72. I seek opportunities to help improve my skills / I always make a plan with milestones to address the timeline for a project / I succeed with challenges that an ambiguous situation brings
+73. I highlight commercial issues that could put the business at risk / I complete my work tasks successfully / I can inspire enthusiasm for a project
+74. My forecasts of future trends are usually accurate / I invest a lot of time in creating a sense of group cohesion in the team / I constantly come up with new ideas
