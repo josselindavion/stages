@@ -43,3 +43,22 @@ Les choix en bleu sur les captures ne sont pas les vraies réponses de Josselin 
 38. I recognize potential problems in different approaches / I am good at complying with other people's authority / I always make a plan with milestones to address the timeline for a project
 39. I succeed with challenges that an ambiguous situation brings / I vary my behavior according to the specific situation I am in / I usually make sure that colleagues are rewarded adequately
 40. I can influence other people to accept my point of view / I am good at making myself understood through writing / I am successful when I have to adjust to a changing work environment
+41. I work with colleagues to reduce environmental waste / I make quick decisions / I always give feedback to people in a structured way
+42. I become disorganized in stressful situations / I often don't notice other people's reactions to events / I often ask colleagues for their advice about typical everyday issues
+43. I tailor the information I present to the needs of the audience / I am aware of how other business units work in my organization / I am exceptionally thorough with my work
+44. I see the errors in plans / I follow new trends and developments in my field very closely / I attempt to be understanding when other people's views differ from my own
+45. I always adhere to ethical standards in my work / I show concern for other people / I am open-minded when it comes to learning new ways of doing my work
+46. I give well-reasoned responses to objections / I treat customer complaints with the highest priority / I always follow the rules at work
+47. I talk about my organization in a positive way to other people / I can perform repetitive tasks with precision / I am good at communicating with people from different cultural backgrounds
+48. I actively lead change initiatives to ensure they succeed / I work very efficiently by myself / I always try to give other people a favorable impression of me
+49. I am always looking for something to keep me busy / I am always successful when managing politics at work / I pick just the right words to express my meaning when speaking
+50. I seek opportunities to help improve my skills / Other people have confidence in what I say / I always arrive at appointments on time
+51. I ask for other people's opinions / I am very effective at prioritizing work tasks / I am quick to identify exceptional talent in my team
+52. I always follow set procedures when it comes to rules of safety at work / I make sure that everyone knows their role in a project / I quickly pick up complex information from written documents
+53. I ensure my decisions are based on logic rather than emotions / I never disclose other people's personal information without permission / I am open to trying other people's creative methods
+54. I develop technological tools to automate tasks / I regularly check whether project resources are sufficient / I am good at working on tasks that are boring or routine
+55. I always give praise for work well done / I change my style of interaction to fit the specific situation / I usually find solutions to complex problems
+56. When I have problems with software or systems I usually try to fix them myself / I take on demanding projects to challenge myself / I usually reach decisions quickly when dealing with work matters
+57. I use social networks to share positive messages about my organization / I give informal feedback to other people on a regular basis / I usually figure things out for myself without asking for help
+58. I do well in situations in which no clear instruction is given / I explore all possible avenues when acquiring information / I make suggestions to other people about how they could develop themselves
+59. I am quick to come up with ways to solve problems / I am committed to producing work that is as close to perfect as possible / I can easily start conversations with strangers
