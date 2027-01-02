@@ -23,3 +23,23 @@ Les choix en bleu sur les captures ne sont pas les vraies réponses de Josselin 
 18. I understand new concepts easily / I take opportunities to participate in competitive activities / I often help other people to resolve conflicts
 19. I consider the expertise level of my potential audience when writing a speech / I prioritize profit-making ventures / I spend time developing new technology tools to improve my work
 20. I often come up with new ideas / I show concern for the well-being of other people at work / My opinions are always based on facts not emotions
+21. I pick up information from long documents quickly / I sometimes spend time seeking the most cost-saving ways of doing things at work / I socialize with my work colleagues
+22. I am very productive when I work on my own / I am good at inspiring people to work harder / I plan the steps I will take before I start an activity
+23. I am usually able to stay focused on lengthy tasks / My written documents are always able to generate readers' interest / I always try to create a positive first impression on other people
+24. I communicate my expectations clearly regarding team member responsibilities / I become more energetic in a competition / I remain polite even when others are rude to me
+25. I meet deadlines / I always cooperate with directions from my supervisor / I assess potential risks when making business decisions
+26. People often rely on my skills to address technical challenges at work / I wait until colleagues are finished speaking before asking questions / I pay attention to cultivating my network of relationships
+27. I tend to speak with emotional energy to engage other people / I take opportunities to get feedback about how I can improve at work / People always have confidence in what I have to say
+28. I consistently act in accordance with ethical standards / I can pick up on other people's emotional cues and predict how they would respond / I am competent working with lots of information
+29. I always check the details of my work / I bring people together to agree on a course of action / I can control my emotions in difficult situations
+30. I maintain close working relationships with my colleagues / I can focus on my work even if there are distractions / I often think about future trends
+31. I do not receive constructive criticism well / I am sometimes wasteful with resources when performing my job / People always say that they find it hard to follow what I am saying
+32. I will adopt a new approach when presented with it / I usually provide feedback to my employees who are performing poorly / I always plan ahead when doing anything
+33. I usually share my expertise with other people / I decide only if I am sure about having considered all the information / I focus on tasks that bring in the highest revenue for my organization
+34. I am very good at identifying other people's strengths / I am able to navigate political dynamics in my workplace with skill / I am always up to date with the progress on tasks
+35. I write in a way that arouses the readers' curiosity / I use the organization's goals to direct my choices at work / I take opportunities to compete against other people
+36. I construct my message to appeal to my listener's emotions / I put group goals first and individual goals second / I persevere with tasks at work in order to achieve goals
+37. I encourage team members to work with others from different backgrounds / I get the details right with my work / I am able to easily comprehend spoken information
+38. I recognize potential problems in different approaches / I am good at complying with other people's authority / I always make a plan with milestones to address the timeline for a project
+39. I succeed with challenges that an ambiguous situation brings / I vary my behavior according to the specific situation I am in / I usually make sure that colleagues are rewarded adequately
+40. I can influence other people to accept my point of view / I am good at making myself understood through writing / I am successful when I have to adjust to a changing work environment
